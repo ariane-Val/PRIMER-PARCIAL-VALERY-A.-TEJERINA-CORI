@@ -1,0 +1,90 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    background-color: blueviolet;
+}
+
+header{
+    background-color: rgb(40, 4, 74);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-weight: bold;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+main{
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section{
+    background-color: white;
+    padding: 40px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.texto h1{
+    color: blue;
+}
+
+.texto p{
+    color: red;
+    font-weight: bold;
+}
+
+.caja{
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+button{
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius:10px ;
+    font-weight: bold;
+    cursor:pointer;
+}
+
+.gif{
+    background-color: #e5e7eb;
+    text-align: center;
+}
+
+.gif img{
+    max-width: 300px;
+    padding: 100px;
+}
+
+.video{
+    background-color: #d1fae5;
+    text-align: center;
+}
+
+video{
+    padding: 100px;
+    max-width: 100%;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
